@@ -9,6 +9,7 @@ TARGET_KERNEL_VERSION := 4.19
 
 # QTI Components
 TARGET_COMMON_QTI_COMPONENTS += \
+    vibrator \
     wlan \
     gps \
     display \
@@ -300,9 +301,6 @@ PRODUCT_PACKAGES += \
     vndservicemanager
 
 # Vibrator
-PRODUCT_PACKAGES += \
-    vendor.qti.hardware.vibrator.service
-
 PRODUCT_COPY_FILES += \
     vendor/qcom/opensource/vibrator/excluded-input-devices.xml:vendor/etc/excluded-input-devices.xml
 
