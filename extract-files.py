@@ -25,6 +25,7 @@ namespace_imports = [
     'vendor/qcom/opensource/dataservices',
     'vendor/qcom/opensource/display',
     'vendor/qcom/common/system/perf',
+    'vendor/qcom/common/vendor/keymaster',
 ]
 
 
