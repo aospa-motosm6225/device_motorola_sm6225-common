@@ -160,7 +160,6 @@ ENABLE_VENDOR_RIL_SERVICE := true
 
 # Recovery
 BOARD_INCLUDE_RECOVERY_DTBO := true
-TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 
 # Sepolicy
 include device/qcom/sepolicy_vndr/SEPolicy.mk
