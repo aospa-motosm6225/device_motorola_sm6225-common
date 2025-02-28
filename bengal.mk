@@ -174,11 +174,15 @@ PRODUCT_PACKAGES += \
 
 # Media
 PRODUCT_PACKAGES += \
-    libOmxCore \
-    libOmxVdec \
-    libOmxVenc \
-    libstagefrighthw \
-    libc2dcolorconvert
+    libc2dcolorconvert \
+    init.qti.media.rc \
+    init.qti.media.sh
+
+PRODUCT_PACKAGES += \
+    libstagefright_softomx_plugin.vendor \
+    vendor.qti.hardware.capabilityconfigstore@1.0.vendor \
+    libcodec2_soft_common.vendor \
+    libsfplugin_ccodec_utils.vendor
 
 # Media - Configs
 PRODUCT_COPY_FILES += \
