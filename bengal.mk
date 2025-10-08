@@ -21,6 +21,7 @@ TARGET_COMMON_QTI_COMPONENTS += \
     perf \
     vibrator \
     wlan
+HARDWARE_PATH := hardware/motorola
 
 # A/B
 AB_OTA_UPDATER := true
