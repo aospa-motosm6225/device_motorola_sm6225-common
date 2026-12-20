@@ -53,7 +53,7 @@ on early-init && property:ro.vendor.build.motfactory=1
 
 on early-init
     # Need to wait for platform path for UTAGs driver to succeed
-    wait /dev/block/platform/soc/${ro.boot.bootdevice}/by-name/hw
+    wait /dev/block/platform/soc/${ro.boot.bootdevice}/by-name/hw 5
 
     # initialize ro.vendor.mot.factory with default value when it is not set
     setprop ro.vendor.mot.factory false
@@ -584,3 +584,4 @@ on property:ro.carrier=ymobile
 
 on property:ro.vendor.hw.pvtui=*
     setprop ro.hardware.device.pvtui ${ro.vendor.hw.pvtui}
+

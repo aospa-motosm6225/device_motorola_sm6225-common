@@ -97,10 +97,6 @@ PRODUCT_PACKAGES += \
     android.frameworks.sensorservice@1.0.vendor \
     vendor.qti.hardware.camera.postproc@1.0.vendor
 
-# ConfigStore
-PRODUCT_PACKAGES += \
-    disable_configstore
-
 # Display
 TARGET_USE_AIDL_QTI_MEMTRACK := true
 
@@ -122,10 +118,6 @@ TARGET_BUILDS_OSS_BIOMETRICS := true
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.3.so.vendor
 
-# FM
-PRODUCT_PACKAGES += \
-    FM2
-    
 # HIDL
 PRODUCT_PACKAGES += \
     libhidltransport.vendor \
@@ -231,7 +223,13 @@ PRODUCT_PACKAGES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
-    hardware/motorola
+    device/qcom/common/vendor/media \
+    hardware/motorola \
+    vendor/qcom/common/vendor/media/legacy
+
+PRODUCT_PACKAGES += \
+    vendor.qti.hardware.vpp@1.1 \
+    vendor.qti.hardware.vpp@1.2
 
 # USB
 PRODUCT_HAS_GADGET_HAL := true
