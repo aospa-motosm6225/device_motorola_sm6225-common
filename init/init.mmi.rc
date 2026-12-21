@@ -381,34 +381,6 @@ on property:sys.boot_completed=1 && property:ro.vendor.zram.swapon=true
 on property:sys.boot_completed=1 && property:ro.vendor.bootreason=coldboot
     start vendor.apanic_copy
 
-on property:ro.vendor.bootreason=watchdog
-    stop surfaceflinger
-    stop zygote
-    stop zygote_secondary
-    stop sensors
-    start vendor.apanic_annotate
-
-on property:ro.vendor.bootreason=pmic_watchdog
-    stop surfaceflinger
-    stop zygote
-    stop zygote_secondary
-    stop sensors
-    start vendor.apanic_annotate
-
-on property:ro.vendor.bootreason=kernel_panic
-    stop surfaceflinger
-    stop zygote
-    stop zygote_secondary
-    stop sensors
-    start vendor.apanic_annotate
-
-on property:ro.vendor.bootreason=hw_warmreset
-    stop surfaceflinger
-    stop zygote
-    stop zygote_secondary
-    stop sensors
-    start vendor.apanic_annotate
-
 on property:persist.vendor.log.aplogd.enable=1
     start vendor.aplogd
 
