@@ -162,6 +162,7 @@ include device/qcom/sepolicy_vndr/SEPolicy.mk
 include device/qcom/common/sepolicy/SEPolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS := $(filter-out device/qcom/common/sepolicy/qva/vendor/bengal,$(BOARD_VENDOR_SEPOLICY_DIRS))
 include hardware/motorola/sepolicy/qti/SEPolicy.mk
+BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
 
 # Verified Boot
 BOARD_AVB_ENABLE := true

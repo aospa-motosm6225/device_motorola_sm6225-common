@@ -376,7 +376,6 @@ on property:sys.boot_completed=1 && property:ro.vendor.zram.swapon=true
     write /proc/sys/vm/page-cluster 0
     swapon_all /vendor/etc/fstab.qcom
     write /proc/sys/vm/swappiness 100
-    setprop sys.sysctl.swappiness 100
 
 on property:sys.boot_completed=1 && property:ro.vendor.bootreason=coldboot
     start vendor.apanic_copy
@@ -419,9 +418,6 @@ on property:ro.vendor.hw.dualsim=true
 
 on property:ro.vendor.hw.dualsim=false
    setprop persist.radio.multisim.config ""
-
-on property:sys.sysctl.swappiness=*
-    write /proc/sys/vm/swappiness ${sys.sysctl.swappiness}
 
 service vendor.mbm_spy /vendor/bin/mbm_spy
     class late_start
