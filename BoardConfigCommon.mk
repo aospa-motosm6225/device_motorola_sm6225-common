@@ -160,6 +160,9 @@ BOARD_INCLUDE_RECOVERY_DTBO := true
 TARGET_EXCLUDE_QCOM_SEPOLICY := true
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 include device/qcom/common/sepolicy/SEPolicy.mk
+ifeq ($(TARGET_DISABLES_GMS),true)
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS := $(filter-out device/qcom/common/sepolicy/pixel/private,$(SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS))
+endif
 BOARD_VENDOR_SEPOLICY_DIRS := $(filter-out device/qcom/common/sepolicy/qva/vendor/bengal,$(BOARD_VENDOR_SEPOLICY_DIRS))
 include hardware/motorola/sepolicy/qti/SEPolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
